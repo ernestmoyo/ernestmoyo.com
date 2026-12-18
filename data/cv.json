@@ -156,7 +156,7 @@
       "summary": "Joined through the Gates Foundation-funded NTD Modelling Consortium grant, led by the University of Oxford Big Data Institute, in which the Pan-African Mosquito Control Association (PAMCA) builds neglected tropical disease modelling capacity in Africa with Ifakara Health Institute as its centre of excellence. Senior Research and Data Scientist with PAMCA from February 2024, then Research Scientist (collaborator) at Ifakara Health Institute on the DM4DM project from July 2024. Built predictive models for malaria and NTD elimination and supported national programmes to use them.",
       "highlights": [
         "Seconded to the Center for Epidemiological Modelling and Analysis (CEMA), University of Nairobi, to continue the NTD Modelling Consortium work until July 2025.",
-        "At CEMA, contributed to data curation for a systematic review and meta-analysis of schistosomiasis control and progress towards elimination in Africa (in press, The Lancet Regional Health – Africa).",
+        "At CEMA, contributed to screening and data curation for a continent-wide systematic review and meta-analysis of schistosomiasis control and progress towards elimination in Africa, published in The Lancet Regional Health – Africa in November 2026.",
         "Supported the build of MosquitoDB, a vector-surveillance database, and its web decision-support tools."
       ]
     },
@@ -319,6 +319,13 @@
     }
   ],
   "publications": [
+    {
+      "name": "Determinants of schistosomiasis control and progress towards elimination in Africa: a systematic review and meta-analysis",
+      "publisher": "The Lancet Regional Health – Africa",
+      "releaseDate": "2026-11-30",
+      "url": "https://doi.org/10.1016/j.lanafr.2026.100198",
+      "summary": "Co-author on a continent-wide review led by the Center for Epidemiological Modelling and Analysis (CEMA), University of Nairobi, covering 151 studies and 395 endemic foci in 27 African countries. Contributed to screening and data extraction. Gates Foundation funded; open access."
+    },
     {
       "name": "High-resolution spatio-temporal risk mapping for malaria in Namibia: a comprehensive analysis",
       "publisher": "Malaria Journal",
@@ -572,7 +579,7 @@
   "meta": {
     "canonical": "https://ernestmoyo.com/cv.json",
     "version": "1.0.0",
-    "lastModified": "2026-11-23T00:00:00Z",
+    "lastModified": "2026-12-18T00:00:00Z",
     "countries": [
       "Tanzania",
       "Zimbabwe",
